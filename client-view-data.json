@@ -1,0 +1,874 @@
+{
+ "version": 1,
+ "generatedAt": "Dec 22, 2026, 11:47 AM CT",
+ "throughDate": "2026-12-21",
+ "firstDate": "2026-11-20",
+ "account": {
+  "name": "TrulyFree.com",
+  "adAccountId": "1294415072085909"
+ },
+ "presets": {
+  "7": {
+   "since": "2026-12-15",
+   "until": "2026-12-21",
+   "campaigns": {
+    "120254501855710174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254443270880174": {
+     "spend": 614.27,
+     "impressions": 8085,
+     "reach": 5569,
+     "clicks": 338,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254443270220174": {
+     "spend": 621.59,
+     "impressions": 23569,
+     "reach": 18869,
+     "clicks": 495,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254443269420174": {
+     "spend": 653.56,
+     "impressions": 6144,
+     "reach": 3289,
+     "clicks": 254,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254513254020174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254373043480174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254306472490174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254306472450174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254306472440174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254305713750174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
+     "results": 1,
+     "costPerResult": 0.0
+    },
+    "120254134667220174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254126694280174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254020244510174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
+     "results": null,
+     "costPerResult": null
+    }
+   }
+  },
+  "14": {
+   "since": "2026-12-08",
+   "until": "2026-12-21",
+   "campaigns": {
+    "120254501855710174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254443270880174": {
+     "spend": 614.27,
+     "impressions": 8085,
+     "reach": 5569,
+     "clicks": 338,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254443270220174": {
+     "spend": 621.59,
+     "impressions": 23569,
+     "reach": 18869,
+     "clicks": 495,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254443269420174": {
+     "spend": 653.56,
+     "impressions": 6144,
+     "reach": 3289,
+     "clicks": 254,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254513254020174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254373043480174": {
+     "spend": 653.68,
+     "impressions": 5819,
+     "reach": 4119,
+     "clicks": 168,
+     "results": 12,
+     "costPerResult": 54.47
+    },
+    "120254306472490174": {
+     "spend": 1982.7,
+     "impressions": 10232,
+     "reach": 7129,
+     "clicks": 617,
+     "results": 70,
+     "costPerResult": 28.32
+    },
+    "120254306472450174": {
+     "spend": 1422.03,
+     "impressions": 13851,
+     "reach": 7872,
+     "clicks": 413,
+     "results": 41,
+     "costPerResult": 34.68
+    },
+    "120254306472440174": {
+     "spend": 1397.4,
+     "impressions": 9366,
+     "reach": 6691,
+     "clicks": 486,
+     "results": 42,
+     "costPerResult": 33.27
+    },
+    "120254305713750174": {
+     "spend": 4169.19,
+     "impressions": 33151,
+     "reach": 17830,
+     "clicks": 1380,
+     "results": 108,
+     "costPerResult": 38.6
+    },
+    "120254134667220174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
+     "results": 3,
+     "costPerResult": 0.0
+    },
+    "120254126694280174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254020244510174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
+     "results": null,
+     "costPerResult": null
+    }
+   }
+  },
+  "28": {
+   "since": "2026-11-24",
+   "until": "2026-12-21",
+   "campaigns": {
+    "120254501855710174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254443270880174": {
+     "spend": 614.27,
+     "impressions": 8085,
+     "reach": 5569,
+     "clicks": 338,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254443270220174": {
+     "spend": 621.59,
+     "impressions": 23569,
+     "reach": 18869,
+     "clicks": 495,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254443269420174": {
+     "spend": 653.56,
+     "impressions": 6144,
+     "reach": 3289,
+     "clicks": 254,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254513254020174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254373043480174": {
+     "spend": 653.68,
+     "impressions": 5819,
+     "reach": 4119,
+     "clicks": 168,
+     "results": 12,
+     "costPerResult": 54.47
+    },
+    "120254306472490174": {
+     "spend": 1982.7,
+     "impressions": 10232,
+     "reach": 7129,
+     "clicks": 617,
+     "results": 70,
+     "costPerResult": 28.32
+    },
+    "120254306472450174": {
+     "spend": 1422.03,
+     "impressions": 13851,
+     "reach": 7872,
+     "clicks": 413,
+     "results": 41,
+     "costPerResult": 34.68
+    },
+    "120254306472440174": {
+     "spend": 1397.4,
+     "impressions": 9366,
+     "reach": 6691,
+     "clicks": 486,
+     "results": 42,
+     "costPerResult": 33.27
+    },
+    "120254305713750174": {
+     "spend": 4169.19,
+     "impressions": 33151,
+     "reach": 17830,
+     "clicks": 1380,
+     "results": 108,
+     "costPerResult": 38.6
+    },
+    "120254134667220174": {
+     "spend": 31996.45,
+     "impressions": 411438,
+     "reach": 253559,
+     "clicks": 31491,
+     "results": 527,
+     "costPerResult": 60.71
+    },
+    "120254126694280174": {
+     "spend": 944.05,
+     "impressions": 339834,
+     "reach": 204961,
+     "clicks": 233,
+     "results": 204961,
+     "costPerResult": 4.61
+    },
+    "120254020244510174": {
+     "spend": 544.92,
+     "impressions": 6368,
+     "reach": 4362,
+     "clicks": 197,
+     "results": null,
+     "costPerResult": null
+    }
+   }
+  }
+ },
+ "campaigns": [
+  {
+   "id": "120254134667220174",
+   "name": "HCO | Truly Free Live Event - Feb 2027 | Sales - Initiate Checkout | Start Nov 2026",
+   "title": "Sales \u2014 Initiate Checkout",
+   "chip": "Sales",
+   "resultNoun": "website checkouts initiated",
+   "featured": true,
+   "daily": {
+    "2026-11-25": {
+     "spend": 22.2,
+     "impressions": 323,
+     "clicks": 20,
+     "results": null
+    },
+    "2026-11-26": {
+     "spend": 625.57,
+     "impressions": 7728,
+     "clicks": 488,
+     "results": 3
+    },
+    "2026-11-27": {
+     "spend": 491.2,
+     "impressions": 4954,
+     "clicks": 381,
+     "results": 2
+    },
+    "2026-11-28": {
+     "spend": 1178.17,
+     "impressions": 10474,
+     "clicks": 670,
+     "results": 13
+    },
+    "2026-11-29": {
+     "spend": 1277.49,
+     "impressions": 9840,
+     "clicks": 381,
+     "results": 10
+    },
+    "2026-11-30": {
+     "spend": 943.27,
+     "impressions": 8583,
+     "clicks": 328,
+     "results": 25
+    },
+    "2026-12-01": {
+     "spend": 621.94,
+     "impressions": 8031,
+     "clicks": 250,
+     "results": 16
+    },
+    "2026-12-02": {
+     "spend": 642.85,
+     "impressions": 8180,
+     "clicks": 383,
+     "results": 17
+    },
+    "2026-12-03": {
+     "spend": 1012.83,
+     "impressions": 14134,
+     "clicks": 1320,
+     "results": 69
+    },
+    "2026-12-04": {
+     "spend": 2771.71,
+     "impressions": 105689,
+     "clicks": 18542,
+     "results": 87
+    },
+    "2026-12-05": {
+     "spend": 2002.47,
+     "impressions": 23561,
+     "clicks": 1630,
+     "results": 50
+    },
+    "2026-12-06": {
+     "spend": 8872.5,
+     "impressions": 79557,
+     "clicks": 3994,
+     "results": 178
+    },
+    "2026-12-07": {
+     "spend": 11534.25,
+     "impressions": 130384,
+     "clicks": 3104,
+     "results": 54
+    },
+    "2026-12-09": {
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "results": 3
+    }
+   }
+  },
+  {
+   "id": "120254306472450174",
+   "name": "HCO | TFL - Phase 2 Brands | Sales - Initiate Checkout | Dec 2026",
+   "title": "Sales \u2014 Initiate Checkout",
+   "chip": "Sales",
+   "resultNoun": "website checkouts initiated",
+   "featured": false,
+   "daily": {
+    "2026-12-08": {
+     "spend": 149.88,
+     "impressions": 1771,
+     "clicks": 67,
+     "results": 9
+    },
+    "2026-12-09": {
+     "spend": 228.86,
+     "impressions": 2667,
+     "clicks": 84,
+     "results": 4
+    },
+    "2026-12-10": {
+     "spend": 255.17,
+     "impressions": 2888,
+     "clicks": 112,
+     "results": 14
+    },
+    "2026-12-11": {
+     "spend": 233.77,
+     "impressions": 2456,
+     "clicks": 73,
+     "results": 6
+    },
+    "2026-12-12": {
+     "spend": 229.1,
+     "impressions": 2169,
+     "clicks": 35,
+     "results": 6
+    },
+    "2026-12-13": {
+     "spend": 191.23,
+     "impressions": 1138,
+     "clicks": 24,
+     "results": 2
+    },
+    "2026-12-14": {
+     "spend": 134.02,
+     "impressions": 762,
+     "clicks": 18,
+     "results": null
+    }
+   }
+  },
+  {
+   "id": "120254306472490174",
+   "name": "HCO | TFL - Phase 2 Cold Lookalike | Sales - Initiate Checkout | Dec 2026",
+   "title": "Sales \u2014 Initiate Checkout",
+   "chip": "Sales",
+   "resultNoun": "website checkouts initiated",
+   "featured": false,
+   "daily": {
+    "2026-12-08": {
+     "spend": 254.12,
+     "impressions": 1346,
+     "clicks": 76,
+     "results": 5
+    },
+    "2026-12-09": {
+     "spend": 345.08,
+     "impressions": 1632,
+     "clicks": 106,
+     "results": 13
+    },
+    "2026-12-10": {
+     "spend": 229.0,
+     "impressions": 1318,
+     "clicks": 88,
+     "results": 13
+    },
+    "2026-12-11": {
+     "spend": 271.12,
+     "impressions": 1454,
+     "clicks": 92,
+     "results": 11
+    },
+    "2026-12-12": {
+     "spend": 258.54,
+     "impressions": 1512,
+     "clicks": 83,
+     "results": 10
+    },
+    "2026-12-13": {
+     "spend": 331.72,
+     "impressions": 1586,
+     "clicks": 103,
+     "results": 15
+    },
+    "2026-12-14": {
+     "spend": 293.12,
+     "impressions": 1384,
+     "clicks": 69,
+     "results": 3
+    }
+   }
+  },
+  {
+   "id": "120254373043480174",
+   "name": "HCO | TFL - Phase 2 Creators | Sales - Initiate Checkout | Dec 2026",
+   "title": "Sales \u2014 Initiate Checkout",
+   "chip": "Sales",
+   "resultNoun": "website checkouts initiated",
+   "featured": false,
+   "daily": {
+    "2026-12-11": {
+     "spend": 105.0,
+     "impressions": 1304,
+     "clicks": 28,
+     "results": 3
+    },
+    "2026-12-12": {
+     "spend": 220.89,
+     "impressions": 2060,
+     "clicks": 63,
+     "results": 4
+    },
+    "2026-12-13": {
+     "spend": 193.02,
+     "impressions": 1409,
+     "clicks": 44,
+     "results": 4
+    },
+    "2026-12-14": {
+     "spend": 134.77,
+     "impressions": 1046,
+     "clicks": 33,
+     "results": 1
+    }
+   }
+  },
+  {
+   "id": "120254306472440174",
+   "name": "HCO | TFL - Phase 2 Warm Affiliate | Sales - Initiate Checkout | Dec 2026",
+   "title": "Sales \u2014 Initiate Checkout",
+   "chip": "Sales",
+   "resultNoun": "website checkouts initiated",
+   "featured": false,
+   "daily": {
+    "2026-12-08": {
+     "spend": 198.06,
+     "impressions": 1557,
+     "clicks": 61,
+     "results": 4
+    },
+    "2026-12-09": {
+     "spend": 247.56,
+     "impressions": 1870,
+     "clicks": 94,
+     "results": 16
+    },
+    "2026-12-10": {
+     "spend": 211.05,
+     "impressions": 1752,
+     "clicks": 97,
+     "results": 8
+    },
+    "2026-12-11": {
+     "spend": 157.94,
+     "impressions": 1388,
+     "clicks": 83,
+     "results": 6
+    },
+    "2026-12-12": {
+     "spend": 204.39,
+     "impressions": 1147,
+     "clicks": 68,
+     "results": 4
+    },
+    "2026-12-13": {
+     "spend": 229.64,
+     "impressions": 929,
+     "clicks": 47,
+     "results": 3
+    },
+    "2026-12-14": {
+     "spend": 148.76,
+     "impressions": 723,
+     "clicks": 36,
+     "results": 1
+    }
+   }
+  },
+  {
+   "id": "120254305713750174",
+   "name": "HCO | TFL - Phase 2 | Sales - Initiate Checkout | Dec 2026",
+   "title": "Sales \u2014 Initiate Checkout",
+   "chip": "Sales",
+   "resultNoun": "website checkouts initiated",
+   "featured": false,
+   "daily": {
+    "2026-12-08": {
+     "spend": 682.91,
+     "impressions": 5427,
+     "clicks": 223,
+     "results": 16
+    },
+    "2026-12-09": {
+     "spend": 754.73,
+     "impressions": 6777,
+     "clicks": 287,
+     "results": 23
+    },
+    "2026-12-10": {
+     "spend": 718.29,
+     "impressions": 6377,
+     "clicks": 257,
+     "results": 22
+    },
+    "2026-12-11": {
+     "spend": 536.9,
+     "impressions": 4956,
+     "clicks": 222,
+     "results": 14
+    },
+    "2026-12-12": {
+     "spend": 600.69,
+     "impressions": 4535,
+     "clicks": 183,
+     "results": 17
+    },
+    "2026-12-13": {
+     "spend": 507.01,
+     "impressions": 3029,
+     "clicks": 128,
+     "results": 9
+    },
+    "2026-12-14": {
+     "spend": 368.66,
+     "impressions": 2050,
+     "clicks": 80,
+     "results": 6
+    },
+    "2026-12-16": {
+     "spend": 0.0,
+     "impressions": 0,
+     "clicks": 0,
+     "results": 1
+    }
+   }
+  },
+  {
+   "id": "120254443270220174",
+   "name": "HCO | TFL - Relaunch Brands | Sales - Purchase | Dec 2026",
+   "title": "Sales \u2014 Purchase",
+   "chip": "Sales",
+   "resultNoun": "website purchases",
+   "featured": false,
+   "daily": {
+    "2026-12-19": {
+     "spend": 275.94,
+     "impressions": 6627,
+     "clicks": 143,
+     "results": null
+    },
+    "2026-12-20": {
+     "spend": 213.38,
+     "impressions": 11899,
+     "clicks": 209,
+     "results": null
+    },
+    "2026-12-21": {
+     "spend": 132.27,
+     "impressions": 5043,
+     "clicks": 143,
+     "results": null
+    }
+   }
+  },
+  {
+   "id": "120254443270880174",
+   "name": "HCO | TFL - Relaunch Creators | Sales - Purchase | Dec 2026",
+   "title": "Sales \u2014 Purchase",
+   "chip": "Sales",
+   "resultNoun": "website purchases",
+   "featured": false,
+   "daily": {
+    "2026-12-19": {
+     "spend": 278.34,
+     "impressions": 3063,
+     "clicks": 81,
+     "results": null
+    },
+    "2026-12-20": {
+     "spend": 162.87,
+     "impressions": 2417,
+     "clicks": 128,
+     "results": null
+    },
+    "2026-12-21": {
+     "spend": 173.06,
+     "impressions": 2605,
+     "clicks": 129,
+     "results": null
+    }
+   }
+  },
+  {
+   "id": "120254443269420174",
+   "name": "HCO | TFL - Relaunch Shared | Sales - Purchase | Dec 2026",
+   "title": "Sales \u2014 Purchase",
+   "chip": "Sales",
+   "resultNoun": "website purchases",
+   "featured": false,
+   "daily": {
+    "2026-12-19": {
+     "spend": 278.88,
+     "impressions": 2586,
+     "clicks": 96,
+     "results": null
+    },
+    "2026-12-20": {
+     "spend": 196.68,
+     "impressions": 1546,
+     "clicks": 78,
+     "results": null
+    },
+    "2026-12-21": {
+     "spend": 178.0,
+     "impressions": 2012,
+     "clicks": 80,
+     "results": null
+    }
+   }
+  },
+  {
+   "id": "120254513254020174",
+   "name": "HCO | TFL | Leads | Lead | Seasoned Posts \u2014 live Redirect | Dec 2026",
+   "title": "Leads \u2014 Lead",
+   "chip": "Leads",
+   "resultNoun": "website leads",
+   "featured": false,
+   "daily": {}
+  },
+  {
+   "id": "120254501855710174",
+   "name": "HCO | TFL | Leads | Lead | jointrulyfreelive.com | Jan 2027",
+   "title": "Leads \u2014 Lead",
+   "chip": "Leads",
+   "resultNoun": "website leads",
+   "featured": false,
+   "daily": {}
+  },
+  {
+   "id": "120254126694280174",
+   "name": "HCO | Truly Free Live Event - Feb 2027 | Awareness | Start Nov 26",
+   "title": "Awareness",
+   "chip": "Awareness",
+   "resultNoun": "Reach",
+   "featured": false,
+   "daily": {
+    "2026-11-25": {
+     "spend": 73.86,
+     "impressions": 25143,
+     "clicks": 27,
+     "results": 24099
+    },
+    "2026-11-26": {
+     "spend": 105.22,
+     "impressions": 36569,
+     "clicks": 19,
+     "results": 32966
+    },
+    "2026-11-27": {
+     "spend": 85.76,
+     "impressions": 31811,
+     "clicks": 29,
+     "results": 29187
+    },
+    "2026-11-28": {
+     "spend": 105.28,
+     "impressions": 33322,
+     "clicks": 11,
+     "results": 29532
+    },
+    "2026-11-29": {
+     "spend": 140.29,
+     "impressions": 47058,
+     "clicks": 24,
+     "results": 41451
+    },
+    "2026-11-30": {
+     "spend": 93.86,
+     "impressions": 31007,
+     "clicks": 15,
+     "results": 27391
+    },
+    "2026-12-01": {
+     "spend": 109.03,
+     "impressions": 37934,
+     "clicks": 21,
+     "results": 34308
+    },
+    "2026-12-02": {
+     "spend": 87.74,
+     "impressions": 33482,
+     "clicks": 30,
+     "results": 30212
+    },
+    "2026-12-03": {
+     "spend": 93.19,
+     "impressions": 42927,
+     "clicks": 47,
+     "results": 39803
+    },
+    "2026-12-04": {
+     "spend": 49.82,
+     "impressions": 20581,
+     "clicks": 10,
+     "results": 18123
+    }
+   }
+  },
+  {
+   "id": "120254020244510174",
+   "name": "HCO | Truly Free Live Event - Feb 2027 | Leads - Form Submits | Start Nov 26",
+   "title": "Leads \u2014 Form Submits",
+   "chip": "Leads",
+   "resultNoun": "website registrations completed",
+   "featured": false,
+   "daily": {
+    "2026-11-25": {
+     "spend": 544.92,
+     "impressions": 6368,
+     "clicks": 197,
+     "results": null
+    }
+   }
+  }
+ ]
+}
