@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "Dec 22, 2026, 11:47 AM CT",
+ "generatedAt": "Dec 22, 2026, 12:36 PM CT",
  "throughDate": "2026-12-21",
  "firstDate": "2026-11-20",
  "account": {
@@ -870,5 +870,116 @@
     }
    }
   }
- ]
+ ],
+ "today": {
+  "date": "2026-12-22",
+  "asOf": "Dec 22, 2026, 12:36 PM CT",
+  "campaigns": {
+   "120254501855710174": {
+    "spend": 35.44,
+    "impressions": 498,
+    "reach": 418,
+    "clicks": 9,
+    "results": null,
+    "costPerResult": null
+   },
+   "120254443270880174": {
+    "spend": 71.28,
+    "impressions": 2056,
+    "reach": 1801,
+    "clicks": 117,
+    "results": null,
+    "costPerResult": null
+   },
+   "120254443270220174": {
+    "spend": 101.86,
+    "impressions": 5656,
+    "reach": 4725,
+    "clicks": 88,
+    "results": null,
+    "costPerResult": null
+   },
+   "120254443269420174": {
+    "spend": 68.1,
+    "impressions": 1107,
+    "reach": 855,
+    "clicks": 89,
+    "results": null,
+    "costPerResult": null
+   },
+   "120254513254020174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "reach": 0,
+    "clicks": 0,
+    "results": null,
+    "costPerResult": null
+   },
+   "120254373043480174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "reach": 0,
+    "clicks": 0,
+    "results": null,
+    "costPerResult": null
+   },
+   "120254306472490174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "reach": 0,
+    "clicks": 0,
+    "results": null,
+    "costPerResult": null
+   },
+   "120254306472450174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "reach": 0,
+    "clicks": 0,
+    "results": null,
+    "costPerResult": null
+   },
+   "120254306472440174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "reach": 0,
+    "clicks": 0,
+    "results": null,
+    "costPerResult": null
+   },
+   "120254305713750174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "reach": 0,
+    "clicks": 0,
+    "results": null,
+    "costPerResult": null
+   },
+   "120254134667220174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "reach": 0,
+    "clicks": 0,
+    "results": null,
+    "costPerResult": null
+   },
+   "120254126694280174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "reach": 0,
+    "clicks": 0,
+    "results": null,
+    "costPerResult": null
+   },
+   "120254020244510174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "reach": 0,
+    "clicks": 0,
+    "results": null,
+    "costPerResult": null
+   }
+  }
+ },
+ "asOf": "Dec 22, 2026, 12:36 PM CT"
 }
