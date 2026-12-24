@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generatedAt": "Dec 23, 2026, 12:43 AM CT",
- "asOf": "Dec 23, 2026, 12:43 AM CT",
- "throughDate": "2026-12-22",
+ "generatedAt": "Dec 24, 2026, 12:43 AM CT",
+ "asOf": "Dec 24, 2026, 12:43 AM CT",
+ "throughDate": "2026-12-23",
  "firstDate": "2026-11-20",
  "account": {
   "name": "TrulyFree.com",
@@ -10,48 +10,56 @@
  },
  "presets": {
   "7": {
-   "since": "2026-12-16",
-   "until": "2026-12-22",
+   "since": "2026-12-17",
+   "until": "2026-12-23",
    "campaigns": {
     "120254513254020174": {
-     "spend": 303.78,
-     "impressions": 4627,
-     "reach": 3414,
-     "clicks": 99,
-     "results": 7,
-     "costPerResult": 43.4
+     "spend": 903.35,
+     "impressions": 12524,
+     "reach": 7635,
+     "clicks": 336,
+     "results": 22,
+     "costPerResult": 41.06
     },
     "120254443270880174": {
-     "spend": 769.26,
-     "impressions": 12873,
-     "reach": 9327,
-     "clicks": 658,
+     "spend": 934.61,
+     "impressions": 18588,
+     "reach": 13229,
+     "clicks": 1165,
      "results": null,
      "costPerResult": null
     },
     "120254443270220174": {
-     "spend": 798.84,
-     "impressions": 35054,
-     "reach": 27878,
-     "clicks": 705,
+     "spend": 975.5,
+     "impressions": 45733,
+     "reach": 34910,
+     "clicks": 1049,
      "results": null,
      "costPerResult": null
     },
     "120254443269420174": {
-     "spend": 805.23,
-     "impressions": 9899,
-     "reach": 6090,
-     "clicks": 572,
+     "spend": 954.71,
+     "impressions": 14431,
+     "reach": 9158,
+     "clicks": 1140,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254526501660174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
      "results": null,
      "costPerResult": null
     },
     "120254501855710174": {
-     "spend": 67.46,
-     "impressions": 891,
+     "spend": 67.5,
+     "impressions": 892,
      "reach": 797,
      "clicks": 24,
      "results": 1,
-     "costPerResult": 67.46
+     "costPerResult": 67.5
     },
     "120254373043480174": {
      "spend": 0.0,
@@ -90,8 +98,8 @@
      "impressions": 0,
      "reach": 0,
      "clicks": 0,
-     "results": 1,
-     "costPerResult": 0.0
+     "results": null,
+     "costPerResult": null
     },
     "120254134667220174": {
      "spend": 0.0,
@@ -120,48 +128,56 @@
    }
   },
   "14": {
-   "since": "2026-12-09",
-   "until": "2026-12-22",
+   "since": "2026-12-10",
+   "until": "2026-12-23",
    "campaigns": {
     "120254513254020174": {
-     "spend": 303.78,
-     "impressions": 4627,
-     "reach": 3414,
-     "clicks": 99,
-     "results": 7,
-     "costPerResult": 43.4
+     "spend": 903.35,
+     "impressions": 12524,
+     "reach": 7635,
+     "clicks": 336,
+     "results": 22,
+     "costPerResult": 41.06
     },
     "120254443270880174": {
-     "spend": 769.26,
-     "impressions": 12873,
-     "reach": 9327,
-     "clicks": 658,
+     "spend": 934.61,
+     "impressions": 18588,
+     "reach": 13229,
+     "clicks": 1165,
      "results": null,
      "costPerResult": null
     },
     "120254443270220174": {
-     "spend": 798.84,
-     "impressions": 35054,
-     "reach": 27878,
-     "clicks": 705,
+     "spend": 975.5,
+     "impressions": 45733,
+     "reach": 34910,
+     "clicks": 1049,
      "results": null,
      "costPerResult": null
     },
     "120254443269420174": {
-     "spend": 805.23,
-     "impressions": 9899,
-     "reach": 6090,
-     "clicks": 572,
+     "spend": 954.71,
+     "impressions": 14431,
+     "reach": 9158,
+     "clicks": 1140,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254526501660174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
      "results": null,
      "costPerResult": null
     },
     "120254501855710174": {
-     "spend": 67.46,
-     "impressions": 891,
+     "spend": 67.5,
+     "impressions": 892,
      "reach": 797,
      "clicks": 24,
      "results": 1,
-     "costPerResult": 67.46
+     "costPerResult": 67.5
     },
     "120254373043480174": {
      "spend": 653.68,
@@ -172,44 +188,44 @@
      "costPerResult": 54.47
     },
     "120254306472490174": {
-     "spend": 1728.58,
-     "impressions": 8886,
-     "reach": 6228,
-     "clicks": 541,
-     "results": 65,
-     "costPerResult": 26.59
+     "spend": 1383.5,
+     "impressions": 7254,
+     "reach": 5259,
+     "clicks": 435,
+     "results": 52,
+     "costPerResult": 26.61
     },
     "120254306472450174": {
-     "spend": 1272.15,
-     "impressions": 12080,
-     "reach": 7289,
-     "clicks": 346,
-     "results": 32,
-     "costPerResult": 39.75
+     "spend": 1043.29,
+     "impressions": 9413,
+     "reach": 6164,
+     "clicks": 262,
+     "results": 28,
+     "costPerResult": 37.26
     },
     "120254306472440174": {
-     "spend": 1199.34,
-     "impressions": 7809,
-     "reach": 5675,
-     "clicks": 425,
-     "results": 38,
-     "costPerResult": 31.56
+     "spend": 951.78,
+     "impressions": 5939,
+     "reach": 4457,
+     "clicks": 331,
+     "results": 22,
+     "costPerResult": 43.26
     },
     "120254305713750174": {
-     "spend": 3486.28,
-     "impressions": 27724,
-     "reach": 15971,
-     "clicks": 1157,
-     "results": 92,
-     "costPerResult": 37.89
+     "spend": 2731.55,
+     "impressions": 20947,
+     "reach": 12892,
+     "clicks": 870,
+     "results": 69,
+     "costPerResult": 39.59
     },
     "120254134667220174": {
      "spend": 0.0,
      "impressions": 0,
      "reach": 0,
      "clicks": 0,
-     "results": 3,
-     "costPerResult": 0.0
+     "results": null,
+     "costPerResult": null
     },
     "120254126694280174": {
      "spend": 0.0,
@@ -230,48 +246,56 @@
    }
   },
   "28": {
-   "since": "2026-11-25",
-   "until": "2026-12-22",
+   "since": "2026-11-26",
+   "until": "2026-12-23",
    "campaigns": {
     "120254513254020174": {
-     "spend": 303.78,
-     "impressions": 4627,
-     "reach": 3414,
-     "clicks": 99,
-     "results": 7,
-     "costPerResult": 43.4
+     "spend": 903.35,
+     "impressions": 12524,
+     "reach": 7635,
+     "clicks": 336,
+     "results": 22,
+     "costPerResult": 41.06
     },
     "120254443270880174": {
-     "spend": 769.26,
-     "impressions": 12873,
-     "reach": 9327,
-     "clicks": 658,
+     "spend": 934.61,
+     "impressions": 18588,
+     "reach": 13229,
+     "clicks": 1165,
      "results": null,
      "costPerResult": null
     },
     "120254443270220174": {
-     "spend": 798.84,
-     "impressions": 35054,
-     "reach": 27878,
-     "clicks": 705,
+     "spend": 975.5,
+     "impressions": 45733,
+     "reach": 34910,
+     "clicks": 1049,
      "results": null,
      "costPerResult": null
     },
     "120254443269420174": {
-     "spend": 805.23,
-     "impressions": 9899,
-     "reach": 6090,
-     "clicks": 572,
+     "spend": 954.71,
+     "impressions": 14431,
+     "reach": 9158,
+     "clicks": 1140,
+     "results": null,
+     "costPerResult": null
+    },
+    "120254526501660174": {
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
      "results": null,
      "costPerResult": null
     },
     "120254501855710174": {
-     "spend": 67.46,
-     "impressions": 891,
+     "spend": 67.5,
+     "impressions": 892,
      "reach": 797,
      "clicks": 24,
      "results": 1,
-     "costPerResult": 67.46
+     "costPerResult": 67.5
     },
     "120254373043480174": {
      "spend": 653.68,
@@ -314,26 +338,26 @@
      "costPerResult": 38.6
     },
     "120254134667220174": {
-     "spend": 31996.45,
-     "impressions": 411438,
-     "reach": 253559,
-     "clicks": 31491,
+     "spend": 31974.25,
+     "impressions": 411115,
+     "reach": 253310,
+     "clicks": 31471,
      "results": 527,
-     "costPerResult": 60.71
+     "costPerResult": 60.67
     },
     "120254126694280174": {
-     "spend": 944.05,
-     "impressions": 339834,
-     "reach": 204961,
-     "clicks": 233,
-     "results": 204961,
-     "costPerResult": 4.61
+     "spend": 870.19,
+     "impressions": 314691,
+     "reach": 190401,
+     "clicks": 206,
+     "results": 190401,
+     "costPerResult": 4.57
     },
     "120254020244510174": {
-     "spend": 544.92,
-     "impressions": 6368,
-     "reach": 4362,
-     "clicks": 197,
+     "spend": 0.0,
+     "impressions": 0,
+     "reach": 0,
+     "clicks": 0,
      "results": null,
      "costPerResult": null
     }
@@ -704,15 +728,21 @@
      "results": null
     },
     "2026-12-21": {
-     "spend": 132.28,
-     "impressions": 5044,
+     "spend": 132.29,
+     "impressions": 5046,
      "clicks": 143,
      "results": null
     },
     "2026-12-22": {
-     "spend": 177.24,
-     "impressions": 11484,
-     "clicks": 210,
+     "spend": 178.11,
+     "impressions": 11515,
+     "clicks": 211,
+     "results": null
+    },
+    "2026-12-23": {
+     "spend": 175.78,
+     "impressions": 10646,
+     "clicks": 343,
      "results": null
     }
    }
@@ -744,9 +774,15 @@
      "results": null
     },
     "2026-12-22": {
-     "spend": 154.99,
-     "impressions": 4786,
-     "clicks": 320,
+     "spend": 155.75,
+     "impressions": 4807,
+     "clicks": 321,
+     "results": null
+    },
+    "2026-12-23": {
+     "spend": 164.59,
+     "impressions": 5694,
+     "clicks": 506,
      "results": null
     }
    }
@@ -778,9 +814,15 @@
      "results": null
     },
     "2026-12-22": {
-     "spend": 151.67,
-     "impressions": 3755,
-     "clicks": 318,
+     "spend": 153.49,
+     "impressions": 3781,
+     "clicks": 323,
+     "results": null
+    },
+    "2026-12-23": {
+     "spend": 147.66,
+     "impressions": 4506,
+     "clicks": 563,
      "results": null
     }
    }
@@ -794,12 +836,27 @@
    "featured": false,
    "daily": {
     "2026-12-22": {
-     "spend": 303.78,
-     "impressions": 4627,
+     "spend": 306.8,
+     "impressions": 4668,
      "clicks": 99,
      "results": 7
+    },
+    "2026-12-23": {
+     "spend": 596.55,
+     "impressions": 7856,
+     "clicks": 237,
+     "results": 15
     }
    }
+  },
+  {
+   "id": "120254526501660174",
+   "name": "HCO | TFL | Leads | Lead | Sherpa LAL Test | Dec 2026",
+   "title": "Leads \u2014 Lead",
+   "chip": "Leads",
+   "resultNoun": "website leads",
+   "featured": false,
+   "daily": {}
   },
   {
    "id": "120254501855710174",
@@ -810,8 +867,8 @@
    "featured": false,
    "daily": {
     "2026-12-22": {
-     "spend": 67.46,
-     "impressions": 891,
+     "spend": 67.5,
+     "impressions": 892,
      "clicks": 24,
      "results": 1
     }
