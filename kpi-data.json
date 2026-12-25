@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generatedAt": "Dec 25, 2026, 7:37 AM CT",
- "asOf": "Dec 25, 2026, 7:37 AM CT",
+ "generatedAt": "Dec 25, 2026, 7:41 AM CT",
+ "asOf": "Dec 25, 2026, 7:41 AM CT",
  "throughDate": "2026-12-24",
  "firstDate": "2026-11-01",
  "account": {
@@ -2147,5 +2147,137 @@
   "cost_per_actual_lead": 45.1,
   "meta_events": 464,
   "cost_per_meta_lead": 44.06
+ },
+ "today": {
+  "date": "2026-12-25",
+  "asOf": "Dec 25, 2026, 7:41 AM CT",
+  "meta": {
+   "spend": 170.4,
+   "impressions": 2555,
+   "linkClicks": 41,
+   "lpViews": 35,
+   "leads": 0
+  },
+  "metaCampaigns": {
+   "120254513254020174": {
+    "spend": 127.62,
+    "impressions": 1256,
+    "linkClicks": 27,
+    "lpViews": 23,
+    "leads": 0
+   },
+   "120254443270880174": {
+    "spend": 12.86,
+    "impressions": 435,
+    "linkClicks": 5,
+    "lpViews": 5,
+    "leads": 0
+   },
+   "120254443270220174": {
+    "spend": 15.25,
+    "impressions": 564,
+    "linkClicks": 6,
+    "lpViews": 4,
+    "leads": 0
+   },
+   "120254443269420174": {
+    "spend": 14.67,
+    "impressions": 300,
+    "linkClicks": 3,
+    "lpViews": 3,
+    "leads": 0
+   },
+   "120254526501660174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   "120254501855710174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   "120254373043480174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   "120254306472490174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   "120254306472450174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   "120254306472440174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   "120254305713750174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   "120254134667220174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   "120254126694280174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   "120254020244510174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   }
+  },
+  "esaCampaigns": {
+   "120254513836320174": {
+    "spend": 142.34,
+    "impressions": 845,
+    "clicks": 42,
+    "results": 5
+   },
+   "120254377702720174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "clicks": 0,
+    "results": null
+   },
+   "120254376475890174": {
+    "spend": 0.0,
+    "impressions": 0,
+    "clicks": 0,
+    "results": null
+   }
+  },
+  "ghl": null
  }
 }
