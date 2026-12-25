@@ -1,0 +1,2151 @@
+{
+ "version": 1,
+ "generatedAt": "Dec 25, 2026, 7:37 AM CT",
+ "asOf": "Dec 25, 2026, 7:37 AM CT",
+ "throughDate": "2026-12-24",
+ "firstDate": "2026-11-01",
+ "account": {
+  "name": "TrulyFree.com",
+  "adAccountId": "1294415072085909"
+ },
+ "meta": {
+  "daily": [
+   {
+    "date": "2026-11-01",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-02",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-03",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-04",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-05",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-06",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-07",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-08",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-09",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-10",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-11",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-12",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-13",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-14",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-15",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-16",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-17",
+    "spend": 76.9,
+    "impressions": 1916,
+    "linkClicks": 44,
+    "lpViews": 38,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-18",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 2,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-19",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-20",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-21",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-22",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-23",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-24",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-11-25",
+    "spend": 640.98,
+    "impressions": 31834,
+    "linkClicks": 137,
+    "lpViews": 110,
+    "leads": 9
+   },
+   {
+    "date": "2026-11-26",
+    "spend": 730.79,
+    "impressions": 44297,
+    "linkClicks": 352,
+    "lpViews": 303,
+    "leads": 3
+   },
+   {
+    "date": "2026-11-27",
+    "spend": 576.96,
+    "impressions": 36765,
+    "linkClicks": 380,
+    "lpViews": 272,
+    "leads": 2
+   },
+   {
+    "date": "2026-11-28",
+    "spend": 1283.45,
+    "impressions": 43796,
+    "linkClicks": 629,
+    "lpViews": 463,
+    "leads": 13
+   },
+   {
+    "date": "2026-11-29",
+    "spend": 1417.78,
+    "impressions": 56898,
+    "linkClicks": 271,
+    "lpViews": 229,
+    "leads": 10
+   },
+   {
+    "date": "2026-11-30",
+    "spend": 1037.13,
+    "impressions": 39590,
+    "linkClicks": 184,
+    "lpViews": 161,
+    "leads": 25
+   },
+   {
+    "date": "2026-12-01",
+    "spend": 730.97,
+    "impressions": 45965,
+    "linkClicks": 164,
+    "lpViews": 142,
+    "leads": 16
+   },
+   {
+    "date": "2026-12-02",
+    "spend": 730.59,
+    "impressions": 41662,
+    "linkClicks": 286,
+    "lpViews": 212,
+    "leads": 17
+   },
+   {
+    "date": "2026-12-03",
+    "spend": 1106.02,
+    "impressions": 57061,
+    "linkClicks": 1292,
+    "lpViews": 781,
+    "leads": 69
+   },
+   {
+    "date": "2026-12-04",
+    "spend": 2821.53,
+    "impressions": 126270,
+    "linkClicks": 20962,
+    "lpViews": 10460,
+    "leads": 87
+   },
+   {
+    "date": "2026-12-05",
+    "spend": 2002.47,
+    "impressions": 23561,
+    "linkClicks": 1281,
+    "lpViews": 865,
+    "leads": 50
+   },
+   {
+    "date": "2026-12-06",
+    "spend": 8872.5,
+    "impressions": 79557,
+    "linkClicks": 2394,
+    "lpViews": 2162,
+    "leads": 178
+   },
+   {
+    "date": "2026-12-07",
+    "spend": 11534.25,
+    "impressions": 130384,
+    "linkClicks": 1930,
+    "lpViews": 1715,
+    "leads": 54
+   },
+   {
+    "date": "2026-12-08",
+    "spend": 1284.97,
+    "impressions": 10101,
+    "linkClicks": 238,
+    "lpViews": 217,
+    "leads": 34
+   },
+   {
+    "date": "2026-12-09",
+    "spend": 1576.23,
+    "impressions": 12946,
+    "linkClicks": 307,
+    "lpViews": 288,
+    "leads": 59
+   },
+   {
+    "date": "2026-12-10",
+    "spend": 1413.51,
+    "impressions": 12335,
+    "linkClicks": 321,
+    "lpViews": 272,
+    "leads": 57
+   },
+   {
+    "date": "2026-12-11",
+    "spend": 1304.73,
+    "impressions": 11558,
+    "linkClicks": 282,
+    "lpViews": 266,
+    "leads": 40
+   },
+   {
+    "date": "2026-12-12",
+    "spend": 1513.61,
+    "impressions": 11423,
+    "linkClicks": 243,
+    "lpViews": 212,
+    "leads": 41
+   },
+   {
+    "date": "2026-12-13",
+    "spend": 1452.62,
+    "impressions": 8091,
+    "linkClicks": 194,
+    "lpViews": 167,
+    "leads": 33
+   },
+   {
+    "date": "2026-12-14",
+    "spend": 1079.33,
+    "impressions": 5965,
+    "linkClicks": 125,
+    "lpViews": 99,
+    "leads": 11
+   },
+   {
+    "date": "2026-12-15",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-12-16",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 1
+   },
+   {
+    "date": "2026-12-17",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-12-18",
+    "spend": 0.0,
+    "impressions": 0,
+    "linkClicks": 0,
+    "lpViews": 0,
+    "leads": 0
+   },
+   {
+    "date": "2026-12-19",
+    "spend": 833.16,
+    "impressions": 12276,
+    "linkClicks": 170,
+    "lpViews": 164,
+    "leads": 1
+   },
+   {
+    "date": "2026-12-20",
+    "spend": 572.93,
+    "impressions": 15862,
+    "linkClicks": 219,
+    "lpViews": 222,
+    "leads": 2
+   },
+   {
+    "date": "2026-12-21",
+    "spend": 483.35,
+    "impressions": 9665,
+    "linkClicks": 124,
+    "lpViews": 112,
+    "leads": 0
+   },
+   {
+    "date": "2026-12-22",
+    "spend": 861.7,
+    "impressions": 25664,
+    "linkClicks": 351,
+    "lpViews": 299,
+    "leads": 7
+   },
+   {
+    "date": "2026-12-23",
+    "spend": 1091.45,
+    "impressions": 28871,
+    "linkClicks": 423,
+    "lpViews": 358,
+    "leads": 6
+   },
+   {
+    "date": "2026-12-24",
+    "spend": 850.71,
+    "impressions": 15542,
+    "linkClicks": 262,
+    "lpViews": 215,
+    "leads": 1
+   }
+  ],
+  "campaigns": [
+   {
+    "id": "120254134667220174",
+    "name": "HCO | Truly Free Live Event - Feb 2027 | Sales - Initiate Checkout | Start Nov 2026",
+    "title": "Sales \u2014 Initiate Checkout",
+    "chip": "Sales",
+    "resultNoun": "checkout starts",
+    "daily": {
+     "2026-11-25": {
+      "spend": 22.2,
+      "impressions": 323,
+      "linkClicks": 21,
+      "lpViews": 12,
+      "leads": 0
+     },
+     "2026-11-26": {
+      "spend": 625.57,
+      "impressions": 7728,
+      "linkClicks": 336,
+      "lpViews": 293,
+      "leads": 3
+     },
+     "2026-11-27": {
+      "spend": 491.2,
+      "impressions": 4954,
+      "linkClicks": 352,
+      "lpViews": 249,
+      "leads": 2
+     },
+     "2026-11-28": {
+      "spend": 1178.17,
+      "impressions": 10474,
+      "linkClicks": 619,
+      "lpViews": 455,
+      "leads": 13
+     },
+     "2026-11-29": {
+      "spend": 1277.49,
+      "impressions": 9840,
+      "linkClicks": 251,
+      "lpViews": 212,
+      "leads": 10
+     },
+     "2026-11-30": {
+      "spend": 943.27,
+      "impressions": 8583,
+      "linkClicks": 170,
+      "lpViews": 150,
+      "leads": 25
+     },
+     "2026-12-01": {
+      "spend": 621.94,
+      "impressions": 8031,
+      "linkClicks": 148,
+      "lpViews": 134,
+      "leads": 16
+     },
+     "2026-12-02": {
+      "spend": 642.85,
+      "impressions": 8180,
+      "linkClicks": 259,
+      "lpViews": 199,
+      "leads": 17
+     },
+     "2026-12-03": {
+      "spend": 1012.83,
+      "impressions": 14134,
+      "linkClicks": 1248,
+      "lpViews": 756,
+      "leads": 69
+     },
+     "2026-12-04": {
+      "spend": 2771.71,
+      "impressions": 105689,
+      "linkClicks": 20955,
+      "lpViews": 10453,
+      "leads": 87
+     },
+     "2026-12-05": {
+      "spend": 2002.47,
+      "impressions": 23561,
+      "linkClicks": 1281,
+      "lpViews": 865,
+      "leads": 50
+     },
+     "2026-12-06": {
+      "spend": 8872.5,
+      "impressions": 79557,
+      "linkClicks": 2394,
+      "lpViews": 2162,
+      "leads": 178
+     },
+     "2026-12-07": {
+      "spend": 11534.25,
+      "impressions": 130384,
+      "linkClicks": 1930,
+      "lpViews": 1715,
+      "leads": 54
+     },
+     "2026-12-08": {
+      "spend": 0.0,
+      "impressions": 0,
+      "linkClicks": 0,
+      "lpViews": 2,
+      "leads": 0
+     },
+     "2026-12-09": {
+      "spend": 0.0,
+      "impressions": 0,
+      "linkClicks": 0,
+      "lpViews": 0,
+      "leads": 3
+     }
+    }
+   },
+   {
+    "id": "120254305713750174",
+    "name": "HCO | TFL - Phase 2 | Sales - Initiate Checkout | Dec 2026",
+    "title": "Sales \u2014 Initiate Checkout",
+    "chip": "Sales",
+    "resultNoun": "checkout starts",
+    "daily": {
+     "2026-12-08": {
+      "spend": 682.91,
+      "impressions": 5427,
+      "linkClicks": 120,
+      "lpViews": 111,
+      "leads": 16
+     },
+     "2026-12-09": {
+      "spend": 754.73,
+      "impressions": 6777,
+      "linkClicks": 157,
+      "lpViews": 148,
+      "leads": 23
+     },
+     "2026-12-10": {
+      "spend": 718.29,
+      "impressions": 6377,
+      "linkClicks": 150,
+      "lpViews": 134,
+      "leads": 22
+     },
+     "2026-12-11": {
+      "spend": 536.9,
+      "impressions": 4956,
+      "linkClicks": 124,
+      "lpViews": 119,
+      "leads": 14
+     },
+     "2026-12-12": {
+      "spend": 600.69,
+      "impressions": 4535,
+      "linkClicks": 98,
+      "lpViews": 89,
+      "leads": 17
+     },
+     "2026-12-13": {
+      "spend": 507.01,
+      "impressions": 3029,
+      "linkClicks": 73,
+      "lpViews": 59,
+      "leads": 9
+     },
+     "2026-12-14": {
+      "spend": 368.66,
+      "impressions": 2050,
+      "linkClicks": 48,
+      "lpViews": 39,
+      "leads": 6
+     },
+     "2026-12-16": {
+      "spend": 0.0,
+      "impressions": 0,
+      "linkClicks": 0,
+      "lpViews": 0,
+      "leads": 1
+     }
+    }
+   },
+   {
+    "id": "120254306472490174",
+    "name": "HCO | TFL - Phase 2 Cold Lookalike | Sales - Initiate Checkout | Dec 2026",
+    "title": "Sales \u2014 Initiate Checkout",
+    "chip": "Sales",
+    "resultNoun": "checkout starts",
+    "daily": {
+     "2026-12-08": {
+      "spend": 254.12,
+      "impressions": 1346,
+      "linkClicks": 45,
+      "lpViews": 38,
+      "leads": 5
+     },
+     "2026-12-09": {
+      "spend": 345.08,
+      "impressions": 1632,
+      "linkClicks": 54,
+      "lpViews": 48,
+      "leads": 13
+     },
+     "2026-12-10": {
+      "spend": 229.0,
+      "impressions": 1318,
+      "linkClicks": 60,
+      "lpViews": 46,
+      "leads": 13
+     },
+     "2026-12-11": {
+      "spend": 271.12,
+      "impressions": 1454,
+      "linkClicks": 54,
+      "lpViews": 50,
+      "leads": 11
+     },
+     "2026-12-12": {
+      "spend": 258.54,
+      "impressions": 1512,
+      "linkClicks": 46,
+      "lpViews": 35,
+      "leads": 10
+     },
+     "2026-12-13": {
+      "spend": 331.72,
+      "impressions": 1586,
+      "linkClicks": 56,
+      "lpViews": 50,
+      "leads": 15
+     },
+     "2026-12-14": {
+      "spend": 293.12,
+      "impressions": 1384,
+      "linkClicks": 39,
+      "lpViews": 29,
+      "leads": 3
+     }
+    }
+   },
+   {
+    "id": "120254306472450174",
+    "name": "HCO | TFL - Phase 2 Brands | Sales - Initiate Checkout | Dec 2026",
+    "title": "Sales \u2014 Initiate Checkout",
+    "chip": "Sales",
+    "resultNoun": "checkout starts",
+    "daily": {
+     "2026-12-08": {
+      "spend": 149.88,
+      "impressions": 1771,
+      "linkClicks": 38,
+      "lpViews": 37,
+      "leads": 9
+     },
+     "2026-12-09": {
+      "spend": 228.86,
+      "impressions": 2667,
+      "linkClicks": 44,
+      "lpViews": 42,
+      "leads": 4
+     },
+     "2026-12-10": {
+      "spend": 255.17,
+      "impressions": 2888,
+      "linkClicks": 60,
+      "lpViews": 50,
+      "leads": 14
+     },
+     "2026-12-11": {
+      "spend": 233.77,
+      "impressions": 2456,
+      "linkClicks": 42,
+      "lpViews": 39,
+      "leads": 6
+     },
+     "2026-12-12": {
+      "spend": 229.1,
+      "impressions": 2169,
+      "linkClicks": 18,
+      "lpViews": 16,
+      "leads": 6
+     },
+     "2026-12-13": {
+      "spend": 191.23,
+      "impressions": 1138,
+      "linkClicks": 13,
+      "lpViews": 14,
+      "leads": 2
+     },
+     "2026-12-14": {
+      "spend": 134.02,
+      "impressions": 762,
+      "linkClicks": 9,
+      "lpViews": 9,
+      "leads": 0
+     }
+    }
+   },
+   {
+    "id": "120254306472440174",
+    "name": "HCO | TFL - Phase 2 Warm Affiliate | Sales - Initiate Checkout | Dec 2026",
+    "title": "Sales \u2014 Initiate Checkout",
+    "chip": "Sales",
+    "resultNoun": "checkout starts",
+    "daily": {
+     "2026-12-08": {
+      "spend": 198.06,
+      "impressions": 1557,
+      "linkClicks": 35,
+      "lpViews": 29,
+      "leads": 4
+     },
+     "2026-12-09": {
+      "spend": 247.56,
+      "impressions": 1870,
+      "linkClicks": 52,
+      "lpViews": 50,
+      "leads": 16
+     },
+     "2026-12-10": {
+      "spend": 211.05,
+      "impressions": 1752,
+      "linkClicks": 51,
+      "lpViews": 42,
+      "leads": 8
+     },
+     "2026-12-11": {
+      "spend": 157.94,
+      "impressions": 1388,
+      "linkClicks": 49,
+      "lpViews": 46,
+      "leads": 6
+     },
+     "2026-12-12": {
+      "spend": 204.39,
+      "impressions": 1147,
+      "linkClicks": 40,
+      "lpViews": 35,
+      "leads": 4
+     },
+     "2026-12-13": {
+      "spend": 229.64,
+      "impressions": 929,
+      "linkClicks": 26,
+      "lpViews": 19,
+      "leads": 3
+     },
+     "2026-12-14": {
+      "spend": 148.76,
+      "impressions": 723,
+      "linkClicks": 15,
+      "lpViews": 10,
+      "leads": 1
+     }
+    }
+   },
+   {
+    "id": "120254513254020174",
+    "name": "HCO | TFL | Leads | Lead | Seasoned Posts \u2014 live Redirect | Dec 2026",
+    "title": "Leads \u2014 Lead",
+    "chip": "Leads",
+    "resultNoun": "checkout starts",
+    "daily": {
+     "2026-12-22": {
+      "spend": 306.8,
+      "impressions": 4668,
+      "linkClicks": 51,
+      "lpViews": 42,
+      "leads": 1
+     },
+     "2026-12-23": {
+      "spend": 598.23,
+      "impressions": 7891,
+      "linkClicks": 129,
+      "lpViews": 114,
+      "leads": 2
+     },
+     "2026-12-24": {
+      "spend": 403.49,
+      "impressions": 5059,
+      "linkClicks": 102,
+      "lpViews": 86,
+      "leads": 0
+     }
+    }
+   },
+   {
+    "id": "120254443269420174",
+    "name": "HCO | TFL - Relaunch Shared | Sales - Purchase | Dec 2026",
+    "title": "Sales \u2014 Purchase",
+    "chip": "Sales",
+    "resultNoun": "checkout starts",
+    "daily": {
+     "2026-12-19": {
+      "spend": 278.88,
+      "impressions": 2586,
+      "linkClicks": 43,
+      "lpViews": 45,
+      "leads": 1
+     },
+     "2026-12-20": {
+      "spend": 196.68,
+      "impressions": 1546,
+      "linkClicks": 27,
+      "lpViews": 24,
+      "leads": 1
+     },
+     "2026-12-21": {
+      "spend": 178.0,
+      "impressions": 2012,
+      "linkClicks": 26,
+      "lpViews": 16,
+      "leads": 0
+     },
+     "2026-12-22": {
+      "spend": 153.49,
+      "impressions": 3781,
+      "linkClicks": 82,
+      "lpViews": 63,
+      "leads": 6
+     },
+     "2026-12-23": {
+      "spend": 148.34,
+      "impressions": 4530,
+      "linkClicks": 56,
+      "lpViews": 42,
+      "leads": 1
+     },
+     "2026-12-24": {
+      "spend": 164.73,
+      "impressions": 3296,
+      "linkClicks": 53,
+      "lpViews": 42,
+      "leads": 0
+     }
+    }
+   },
+   {
+    "id": "120254443270220174",
+    "name": "HCO | TFL - Relaunch Brands | Sales - Purchase | Dec 2026",
+    "title": "Sales \u2014 Purchase",
+    "chip": "Sales",
+    "resultNoun": "checkout starts",
+    "daily": {
+     "2026-12-19": {
+      "spend": 275.94,
+      "impressions": 6627,
+      "linkClicks": 89,
+      "lpViews": 82,
+      "leads": 0
+     },
+     "2026-12-20": {
+      "spend": 213.38,
+      "impressions": 11899,
+      "linkClicks": 154,
+      "lpViews": 163,
+      "leads": 1
+     },
+     "2026-12-21": {
+      "spend": 132.29,
+      "impressions": 5046,
+      "linkClicks": 64,
+      "lpViews": 64,
+      "leads": 0
+     },
+     "2026-12-22": {
+      "spend": 178.16,
+      "impressions": 11516,
+      "linkClicks": 117,
+      "lpViews": 108,
+      "leads": 0
+     },
+     "2026-12-23": {
+      "spend": 179.15,
+      "impressions": 10717,
+      "linkClicks": 141,
+      "lpViews": 130,
+      "leads": 0
+     },
+     "2026-12-24": {
+      "spend": 128.95,
+      "impressions": 3391,
+      "linkClicks": 39,
+      "lpViews": 33,
+      "leads": 1
+     }
+    }
+   },
+   {
+    "id": "120254443270880174",
+    "name": "HCO | TFL - Relaunch Creators | Sales - Purchase | Dec 2026",
+    "title": "Sales \u2014 Purchase",
+    "chip": "Sales",
+    "resultNoun": "checkout starts",
+    "daily": {
+     "2026-12-19": {
+      "spend": 278.34,
+      "impressions": 3063,
+      "linkClicks": 38,
+      "lpViews": 37,
+      "leads": 0
+     },
+     "2026-12-20": {
+      "spend": 162.87,
+      "impressions": 2417,
+      "linkClicks": 38,
+      "lpViews": 35,
+      "leads": 0
+     },
+     "2026-12-21": {
+      "spend": 173.06,
+      "impressions": 2607,
+      "linkClicks": 34,
+      "lpViews": 32,
+      "leads": 0
+     },
+     "2026-12-22": {
+      "spend": 155.75,
+      "impressions": 4807,
+      "linkClicks": 87,
+      "lpViews": 77,
+      "leads": 0
+     },
+     "2026-12-23": {
+      "spend": 165.73,
+      "impressions": 5733,
+      "linkClicks": 97,
+      "lpViews": 72,
+      "leads": 3
+     },
+     "2026-12-24": {
+      "spend": 153.54,
+      "impressions": 3796,
+      "linkClicks": 68,
+      "lpViews": 54,
+      "leads": 0
+     }
+    }
+   },
+   {
+    "id": "120254126694280174",
+    "name": "HCO | Truly Free Live Event - Feb 2027 | Awareness | Start Nov 26",
+    "title": "Awareness",
+    "chip": "Awareness",
+    "resultNoun": "checkout starts",
+    "daily": {
+     "2026-11-25": {
+      "spend": 73.86,
+      "impressions": 25143,
+      "linkClicks": 15,
+      "lpViews": 13,
+      "leads": 0
+     },
+     "2026-11-26": {
+      "spend": 105.22,
+      "impressions": 36569,
+      "linkClicks": 16,
+      "lpViews": 10,
+      "leads": 0
+     },
+     "2026-11-27": {
+      "spend": 85.76,
+      "impressions": 31811,
+      "linkClicks": 28,
+      "lpViews": 23,
+      "leads": 0
+     },
+     "2026-11-28": {
+      "spend": 105.28,
+      "impressions": 33322,
+      "linkClicks": 10,
+      "lpViews": 8,
+      "leads": 0
+     },
+     "2026-11-29": {
+      "spend": 140.29,
+      "impressions": 47058,
+      "linkClicks": 20,
+      "lpViews": 17,
+      "leads": 0
+     },
+     "2026-11-30": {
+      "spend": 93.86,
+      "impressions": 31007,
+      "linkClicks": 14,
+      "lpViews": 11,
+      "leads": 0
+     },
+     "2026-12-01": {
+      "spend": 109.03,
+      "impressions": 37934,
+      "linkClicks": 16,
+      "lpViews": 8,
+      "leads": 0
+     },
+     "2026-12-02": {
+      "spend": 87.74,
+      "impressions": 33482,
+      "linkClicks": 27,
+      "lpViews": 13,
+      "leads": 0
+     },
+     "2026-12-03": {
+      "spend": 93.19,
+      "impressions": 42927,
+      "linkClicks": 44,
+      "lpViews": 25,
+      "leads": 0
+     },
+     "2026-12-04": {
+      "spend": 49.82,
+      "impressions": 20581,
+      "linkClicks": 7,
+      "lpViews": 7,
+      "leads": 0
+     }
+    }
+   },
+   {
+    "id": "120254373043480174",
+    "name": "HCO | TFL - Phase 2 Creators | Sales - Initiate Checkout | Dec 2026",
+    "title": "Sales \u2014 Initiate Checkout",
+    "chip": "Sales",
+    "resultNoun": "checkout starts",
+    "daily": {
+     "2026-12-11": {
+      "spend": 105.0,
+      "impressions": 1304,
+      "linkClicks": 13,
+      "lpViews": 12,
+      "leads": 3
+     },
+     "2026-12-12": {
+      "spend": 220.89,
+      "impressions": 2060,
+      "linkClicks": 41,
+      "lpViews": 37,
+      "leads": 4
+     },
+     "2026-12-13": {
+      "spend": 193.02,
+      "impressions": 1409,
+      "linkClicks": 26,
+      "lpViews": 25,
+      "leads": 4
+     },
+     "2026-12-14": {
+      "spend": 134.77,
+      "impressions": 1046,
+      "linkClicks": 14,
+      "lpViews": 12,
+      "leads": 1
+     }
+    }
+   },
+   {
+    "id": "120254020244510174",
+    "name": "HCO | Truly Free Live Event - Feb 2027 | Leads - Form Submits | Start Nov 26",
+    "title": "Leads \u2014 Form Submits",
+    "chip": "Leads",
+    "resultNoun": "checkout starts",
+    "daily": {
+     "2026-11-17": {
+      "spend": 76.9,
+      "impressions": 1916,
+      "linkClicks": 44,
+      "lpViews": 38,
+      "leads": 0
+     },
+     "2026-11-18": {
+      "spend": 0.0,
+      "impressions": 0,
+      "linkClicks": 0,
+      "lpViews": 2,
+      "leads": 0
+     },
+     "2026-11-25": {
+      "spend": 544.92,
+      "impressions": 6368,
+      "linkClicks": 101,
+      "lpViews": 85,
+      "leads": 9
+     }
+    }
+   },
+   {
+    "id": "120254501855710174",
+    "name": "HCO | TFL | Leads | Lead | jointrulyfreelive.com | Jan 2027",
+    "title": "Leads \u2014 Lead",
+    "chip": "Leads",
+    "resultNoun": "checkout starts",
+    "daily": {
+     "2026-12-22": {
+      "spend": 67.5,
+      "impressions": 892,
+      "linkClicks": 14,
+      "lpViews": 9,
+      "leads": 0
+     }
+    }
+   },
+   {
+    "id": "120254526501660174",
+    "name": "HCO | TFL | Leads | Lead | Sherpa LAL Test | Dec 2026",
+    "title": "Leads \u2014 Lead",
+    "chip": "Leads",
+    "resultNoun": "checkout starts",
+    "daily": {}
+   }
+  ],
+  "placements": [
+   {
+    "placement": "audience_network_rewarded_video",
+    "impressions": 49657,
+    "linkClicks": 19060,
+    "spend": 682.68,
+    "leads": 2,
+    "clickShare": 56.8,
+    "leadShare": 0.2,
+    "costPerLead": 341.34
+   },
+   {
+    "placement": "facebook_reels",
+    "impressions": 180373,
+    "linkClicks": 4620,
+    "spend": 18141.65,
+    "leads": 323,
+    "clickShare": 13.8,
+    "leadShare": 39.1,
+    "costPerLead": 56.17
+   },
+   {
+    "placement": "mobile_external_only",
+    "impressions": 42274,
+    "linkClicks": 4158,
+    "spend": 349.27,
+    "leads": 1,
+    "clickShare": 12.4,
+    "leadShare": 0.1,
+    "costPerLead": 349.27
+   },
+   {
+    "placement": "mobile_app_feed",
+    "impressions": 113082,
+    "linkClicks": 1923,
+    "spend": 8826.28,
+    "leads": 133,
+    "clickShare": 5.7,
+    "leadShare": 16.1,
+    "costPerLead": 66.36
+   },
+   {
+    "placement": "instagramstream",
+    "impressions": 124422,
+    "linkClicks": 1663,
+    "spend": 8531.24,
+    "leads": 190,
+    "clickShare": 5.0,
+    "leadShare": 23.0,
+    "costPerLead": 44.9
+   },
+   {
+    "placement": "instagram_reels",
+    "impressions": 51234,
+    "linkClicks": 828,
+    "spend": 5237.59,
+    "leads": 122,
+    "clickShare": 2.5,
+    "leadShare": 14.8,
+    "costPerLead": 42.93
+   },
+   {
+    "placement": "facebook_stories",
+    "impressions": 6703,
+    "linkClicks": 459,
+    "spend": 1598.09,
+    "leads": 10,
+    "clickShare": 1.4,
+    "leadShare": 1.2,
+    "costPerLead": 159.81
+   },
+   {
+    "placement": "instagram_stories",
+    "impressions": 18555,
+    "linkClicks": 332,
+    "spend": 1719.1,
+    "leads": 20,
+    "clickShare": 1.0,
+    "leadShare": 2.4,
+    "costPerLead": 85.95
+   },
+   {
+    "placement": "marketplace_mobile",
+    "impressions": 296005,
+    "linkClicks": 148,
+    "spend": 866.61,
+    "leads": 0,
+    "clickShare": 0.4,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "mobile_instream_video",
+    "impressions": 3966,
+    "linkClicks": 117,
+    "spend": 528.31,
+    "leads": 13,
+    "clickShare": 0.3,
+    "leadShare": 1.6,
+    "costPerLead": 40.64
+   },
+   {
+    "placement": "desktop_feed",
+    "impressions": 9826,
+    "linkClicks": 94,
+    "spend": 888.36,
+    "leads": 8,
+    "clickShare": 0.3,
+    "leadShare": 1.0,
+    "costPerLead": 111.05
+   },
+   {
+    "placement": "facebook_reels_overlay",
+    "impressions": 20414,
+    "linkClicks": 66,
+    "spend": 51.05,
+    "leads": 0,
+    "clickShare": 0.2,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "threads_feed",
+    "impressions": 1986,
+    "linkClicks": 46,
+    "spend": 104.43,
+    "leads": 2,
+    "clickShare": 0.1,
+    "leadShare": 0.2,
+    "costPerLead": 52.22
+   },
+   {
+    "placement": "Unknown",
+    "impressions": 735,
+    "linkClicks": 9,
+    "spend": 43.98,
+    "leads": 0,
+    "clickShare": 0.0,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "facebook_profile_feed_mobile",
+    "impressions": 672,
+    "linkClicks": 7,
+    "spend": 44.1,
+    "leads": 0,
+    "clickShare": 0.0,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "marketplace_desktop",
+    "impressions": 12636,
+    "linkClicks": 7,
+    "spend": 38.26,
+    "leads": 0,
+    "clickShare": 0.0,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "right_hand",
+    "impressions": 2353,
+    "linkClicks": 6,
+    "spend": 13.92,
+    "leads": 1,
+    "clickShare": 0.0,
+    "leadShare": 0.1,
+    "costPerLead": 13.92
+   },
+   {
+    "placement": "whatsapp_status",
+    "impressions": 546,
+    "linkClicks": 6,
+    "spend": 23.86,
+    "leads": 0,
+    "clickShare": 0.0,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "mobile_web_feed",
+    "impressions": 2065,
+    "linkClicks": 5,
+    "spend": 99.37,
+    "leads": 1,
+    "clickShare": 0.0,
+    "leadShare": 0.1,
+    "costPerLead": 99.37
+   },
+   {
+    "placement": "instagram_desktop_web_feed",
+    "impressions": 572,
+    "linkClicks": 4,
+    "spend": 35.29,
+    "leads": 0,
+    "clickShare": 0.0,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "audience_network_classic_desktop",
+    "impressions": 18,
+    "linkClicks": 2,
+    "spend": 1.33,
+    "leads": 0,
+    "clickShare": 0.0,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "facebook_notification",
+    "impressions": 71,
+    "linkClicks": 2,
+    "spend": 6.51,
+    "leads": 0,
+    "clickShare": 0.0,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "instagram_desktop_web_story",
+    "impressions": 33,
+    "linkClicks": 1,
+    "spend": 4.14,
+    "leads": 0,
+    "clickShare": 0.0,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "instagram_mobile_web_feed",
+    "impressions": 255,
+    "linkClicks": 1,
+    "spend": 9.43,
+    "leads": 0,
+    "clickShare": 0.0,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "facebook_reels_mobile_web",
+    "impressions": 810,
+    "linkClicks": 1,
+    "spend": 26.91,
+    "leads": 0,
+    "clickShare": 0.0,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "instagram_explore_grid_home",
+    "impressions": 168,
+    "linkClicks": 0,
+    "spend": 2.69,
+    "leads": 0,
+    "clickShare": 0.0,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "instagram_mobile_web_story",
+    "impressions": 10,
+    "linkClicks": 0,
+    "spend": 0.0,
+    "leads": 0,
+    "clickShare": 0.0,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "biz_disco_feed_mobile",
+    "impressions": 3,
+    "linkClicks": 0,
+    "spend": 0.01,
+    "leads": 0,
+    "clickShare": 0.0,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "desktop_instream_video",
+    "impressions": 2,
+    "linkClicks": 0,
+    "spend": 0.08,
+    "leads": 0,
+    "clickShare": 0.0,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "instagram_search",
+    "impressions": 26,
+    "linkClicks": 0,
+    "spend": 0.58,
+    "leads": 0,
+    "clickShare": 0.0,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "search_serp_desktop",
+    "impressions": 24,
+    "linkClicks": 0,
+    "spend": 0.49,
+    "leads": 0,
+    "clickShare": 0.0,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "search_serp_mobile",
+    "impressions": 359,
+    "linkClicks": 0,
+    "spend": 5.0,
+    "leads": 0,
+    "clickShare": 0.0,
+    "leadShare": 0.0,
+    "costPerLead": null
+   }
+  ],
+  "placementsWindow": {
+   "since": "2026-11-01",
+   "until": "2026-12-24"
+  }
+ },
+ "esa": {
+  "campaigns": [
+   {
+    "id": "120254513836320174",
+    "name": "ESA | TFL | Lane 2 | Instant Forms | Creators+Brands",
+    "title": "ESA \u2014 Instant Forms (Lane 2)",
+    "chip": "ESA",
+    "resultNoun": "instant form leads",
+    "daily": {
+     "2026-12-22": {
+      "spend": 347.01,
+      "impressions": 3606,
+      "clicks": 147,
+      "results": 5
+     },
+     "2026-12-23": {
+      "spend": 378.35,
+      "impressions": 2535,
+      "clicks": 170,
+      "results": 19
+     },
+     "2026-12-24": {
+      "spend": 641.82,
+      "impressions": 3887,
+      "clicks": 265,
+      "results": 30
+     }
+    }
+   },
+   {
+    "id": "120254377702720174",
+    "name": "ESA | TFL | Sales | InitiateCheckout | jointrulyfreelive.com | Dec 2026",
+    "title": "ESA \u2014 Sales \u00b7 jointrulyfreelive.com",
+    "chip": "ESA",
+    "resultNoun": "checkout starts",
+    "daily": {
+     "2026-12-11": {
+      "spend": 166.48,
+      "impressions": 1602,
+      "clicks": 52,
+      "results": 2
+     },
+     "2026-12-12": {
+      "spend": 376.18,
+      "impressions": 3164,
+      "clicks": 105,
+      "results": 6
+     },
+     "2026-12-13": {
+      "spend": 466.39,
+      "impressions": 2734,
+      "clicks": 127,
+      "results": 15
+     },
+     "2026-12-14": {
+      "spend": 337.46,
+      "impressions": 2222,
+      "clicks": 95,
+      "results": 10
+     }
+    }
+   },
+   {
+    "id": "120254376475890174",
+    "name": "ESA \u2014 Truly Free Live | Sales | Website | Dec 2026",
+    "title": "ESA \u2014 Sales (Website)",
+    "chip": "ESA",
+    "resultNoun": "results",
+    "daily": {
+     "2026-12-11": {
+      "spend": 111.28,
+      "impressions": 1434,
+      "clicks": 36,
+      "results": null
+     },
+     "2026-12-12": {
+      "spend": 0.0,
+      "impressions": 0,
+      "clicks": 0,
+      "results": null
+     }
+    }
+   }
+  ],
+  "daily": [
+   {
+    "date": "2026-12-11",
+    "spend": 277.76,
+    "impressions": 3036,
+    "clicks": 88
+   },
+   {
+    "date": "2026-12-12",
+    "spend": 376.18,
+    "impressions": 3164,
+    "clicks": 105
+   },
+   {
+    "date": "2026-12-13",
+    "spend": 466.39,
+    "impressions": 2734,
+    "clicks": 127
+   },
+   {
+    "date": "2026-12-14",
+    "spend": 337.46,
+    "impressions": 2222,
+    "clicks": 95
+   },
+   {
+    "date": "2026-12-22",
+    "spend": 347.01,
+    "impressions": 3606,
+    "clicks": 147
+   },
+   {
+    "date": "2026-12-23",
+    "spend": 378.35,
+    "impressions": 2535,
+    "clicks": 170
+   },
+   {
+    "date": "2026-12-24",
+    "spend": 641.82,
+    "impressions": 3887,
+    "clicks": 265
+   }
+  ]
+ },
+ "ghl": {
+  "loaded": true,
+  "daily": [
+   {
+    "date": "2026-11-01",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-02",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-03",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-04",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-05",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-06",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-07",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-08",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-09",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-10",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-11",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-12",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-13",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-14",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-15",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-16",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-17",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-18",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-19",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-20",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-21",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-22",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-23",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-24",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-25",
+    "leads": 12,
+    "creators": 8,
+    "brands": 4,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-26",
+    "leads": 6,
+    "creators": 3,
+    "brands": 3,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-27",
+    "leads": 2,
+    "creators": 2,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-28",
+    "leads": 15,
+    "creators": 11,
+    "brands": 4,
+    "purchases": 1,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-29",
+    "leads": 24,
+    "creators": 15,
+    "brands": 8,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-11-30",
+    "leads": 31,
+    "creators": 21,
+    "brands": 10,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-01",
+    "leads": 6,
+    "creators": 6,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-02",
+    "leads": 12,
+    "creators": 8,
+    "brands": 4,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-03",
+    "leads": 40,
+    "creators": 28,
+    "brands": 12,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-04",
+    "leads": 55,
+    "creators": 38,
+    "brands": 17,
+    "purchases": 1,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-05",
+    "leads": 32,
+    "creators": 25,
+    "brands": 7,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-06",
+    "leads": 113,
+    "creators": 75,
+    "brands": 38,
+    "purchases": 1,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-07",
+    "leads": 29,
+    "creators": 17,
+    "brands": 12,
+    "purchases": 1,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-08",
+    "leads": 15,
+    "creators": 10,
+    "brands": 5,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-09",
+    "leads": 39,
+    "creators": 31,
+    "brands": 8,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-10",
+    "leads": 25,
+    "creators": 21,
+    "brands": 4,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-11",
+    "leads": 23,
+    "creators": 15,
+    "brands": 8,
+    "purchases": 0,
+    "withHandle": 7,
+    "withWebsite": 1
+   },
+   {
+    "date": "2026-12-12",
+    "leads": 22,
+    "creators": 16,
+    "brands": 6,
+    "purchases": 0,
+    "withHandle": 16,
+    "withWebsite": 6
+   },
+   {
+    "date": "2026-12-13",
+    "leads": 21,
+    "creators": 13,
+    "brands": 8,
+    "purchases": 0,
+    "withHandle": 13,
+    "withWebsite": 8
+   },
+   {
+    "date": "2026-12-14",
+    "leads": 7,
+    "creators": 5,
+    "brands": 2,
+    "purchases": 0,
+    "withHandle": 5,
+    "withWebsite": 2
+   },
+   {
+    "date": "2026-12-15",
+    "leads": 1,
+    "creators": 1,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 1,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-16",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-17",
+    "leads": 1,
+    "creators": 0,
+    "brands": 1,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 1
+   },
+   {
+    "date": "2026-12-18",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-19",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-20",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-21",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-22",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-23",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-24",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   }
+  ],
+  "byCampaign": [
+   {
+    "campaign": "HCO | TFL - Phase 2 Cold Lookalike | Sales - Initiate Checkout | Dec 2026",
+    "leads": 19,
+    "qualified": 0,
+    "purchases": 0
+   },
+   {
+    "campaign": "HCO | TFL - Phase 2 | Sales - Initiate Checkout | Dec 2026",
+    "leads": 17,
+    "qualified": 0,
+    "purchases": 0
+   },
+   {
+    "campaign": "HCO | TFL - Phase 2 Creators | Sales - Initiate Checkout | Dec 2026",
+    "leads": 7,
+    "qualified": 0,
+    "purchases": 0
+   },
+   {
+    "campaign": "HCO | TFL - Phase 2 Brands | Sales - Initiate Checkout | Dec 2026",
+    "leads": 5,
+    "qualified": 0,
+    "purchases": 0
+   },
+   {
+    "campaign": "HCO | TFL - Phase 2 Warm Affiliate | Sales - Initiate Checkout | Dec 2026",
+    "leads": 5,
+    "qualified": 0,
+    "purchases": 0
+   }
+  ],
+  "totals": {
+   "leads": 531,
+   "creators": 369,
+   "brands": 161,
+   "with_handle": 42,
+   "with_website": 18,
+   "with_sells": 0,
+   "qualified": 0,
+   "purchases": 4
+  }
+ },
+ "baseline": {
+  "label": "Phase One (Nov 1 \u2013 Dec 6, 2026)",
+  "spend": 22009.3,
+  "crm_leads": 488,
+  "cost_per_actual_lead": 45.1,
+  "meta_events": 464,
+  "cost_per_meta_lead": 44.06
+ }
+}
