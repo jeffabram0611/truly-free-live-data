@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generatedAt": "Dec 28, 2026, 6:42 AM CT",
- "asOf": "Dec 28, 2026, 6:42 AM CT",
- "throughDate": "2026-12-27",
+ "generatedAt": "Dec 29, 2026, 6:42 AM CT",
+ "asOf": "Dec 29, 2026, 6:42 AM CT",
+ "throughDate": "2026-12-28",
  "firstDate": "2026-11-01",
  "account": {
   "name": "TrulyFree.com",
@@ -452,18 +452,26 @@
    },
    {
     "date": "2026-12-26",
-    "spend": 1128.3,
-    "impressions": 25224,
+    "spend": 1128.45,
+    "impressions": 25227,
     "linkClicks": 403,
     "lpViews": 350,
     "leads": 4
    },
    {
     "date": "2026-12-27",
-    "spend": 1308.69,
-    "impressions": 32209,
-    "linkClicks": 536,
+    "spend": 1312.53,
+    "impressions": 32281,
+    "linkClicks": 537,
     "lpViews": 521,
+    "leads": 3
+   },
+   {
+    "date": "2026-12-28",
+    "spend": 1096.83,
+    "impressions": 30499,
+    "linkClicks": 535,
+    "lpViews": 489,
     "leads": 3
    }
   ],
@@ -683,18 +691,25 @@
       "leads": 0
      },
      "2026-12-26": {
-      "spend": 569.88,
-      "impressions": 4940,
+      "spend": 570.01,
+      "impressions": 4942,
       "linkClicks": 149,
       "lpViews": 136,
       "leads": 3
      },
      "2026-12-27": {
-      "spend": 566.47,
-      "impressions": 5739,
+      "spend": 566.97,
+      "impressions": 5750,
       "linkClicks": 142,
       "lpViews": 133,
       "leads": 3
+     },
+     "2026-12-28": {
+      "spend": 495.07,
+      "impressions": 5028,
+      "linkClicks": 121,
+      "lpViews": 109,
+      "leads": 0
      }
     }
    },
@@ -820,11 +835,18 @@
       "leads": 0
      },
      "2026-12-27": {
-      "spend": 240.03,
-      "impressions": 6064,
+      "spend": 241.39,
+      "impressions": 6080,
       "linkClicks": 56,
       "lpViews": 53,
       "leads": 0
+     },
+     "2026-12-28": {
+      "spend": 196.97,
+      "impressions": 5872,
+      "linkClicks": 73,
+      "lpViews": 65,
+      "leads": 3
      }
     }
    },
@@ -892,10 +914,17 @@
       "leads": 1
      },
      "2026-12-27": {
-      "spend": 249.78,
-      "impressions": 13565,
+      "spend": 250.13,
+      "impressions": 13580,
       "linkClicks": 165,
       "lpViews": 161,
+      "leads": 0
+     },
+     "2026-12-28": {
+      "spend": 202.32,
+      "impressions": 14152,
+      "linkClicks": 169,
+      "lpViews": 156,
       "leads": 0
      }
     }
@@ -957,17 +986,24 @@
       "leads": 0
      },
      "2026-12-26": {
-      "spend": 166.78,
-      "impressions": 6522,
+      "spend": 166.8,
+      "impressions": 6523,
       "linkClicks": 104,
       "lpViews": 82,
       "leads": 0
      },
      "2026-12-27": {
-      "spend": 252.41,
-      "impressions": 6841,
-      "linkClicks": 173,
+      "spend": 254.04,
+      "impressions": 6871,
+      "linkClicks": 174,
       "lpViews": 174,
+      "leads": 0
+     },
+     "2026-12-28": {
+      "spend": 202.47,
+      "impressions": 5447,
+      "linkClicks": 172,
+      "lpViews": 159,
       "leads": 0
      }
     }
@@ -1266,19 +1302,19 @@
     "linkClicks": 19060,
     "spend": 682.68,
     "leads": 2,
-    "clickShare": 54.7,
+    "clickShare": 53.9,
     "leadShare": 0.2,
     "costPerLead": 341.34
    },
    {
     "placement": "facebook_reels",
-    "impressions": 212327,
-    "linkClicks": 4916,
-    "spend": 19624.39,
+    "impressions": 221625,
+    "linkClicks": 4996,
+    "spend": 20066.27,
     "leads": 327,
     "clickShare": 14.1,
-    "leadShare": 39.3,
-    "costPerLead": 60.01
+    "leadShare": 39.1,
+    "costPerLead": 61.36
    },
    {
     "placement": "mobile_external_only",
@@ -1286,59 +1322,59 @@
     "linkClicks": 4158,
     "spend": 349.27,
     "leads": 1,
-    "clickShare": 11.9,
+    "clickShare": 11.7,
     "leadShare": 0.1,
     "costPerLead": 349.27
    },
    {
     "placement": "mobile_app_feed",
-    "impressions": 139042,
-    "linkClicks": 2547,
-    "spend": 9708.2,
-    "leads": 135,
-    "clickShare": 7.3,
-    "leadShare": 16.2,
-    "costPerLead": 71.91
+    "impressions": 148888,
+    "linkClicks": 2835,
+    "spend": 10088.09,
+    "leads": 137,
+    "clickShare": 8.0,
+    "leadShare": 16.4,
+    "costPerLead": 73.64
    },
    {
     "placement": "instagramstream",
-    "impressions": 140369,
-    "linkClicks": 1916,
-    "spend": 8992.63,
-    "leads": 190,
-    "clickShare": 5.5,
+    "impressions": 150307,
+    "linkClicks": 2055,
+    "spend": 9150.2,
+    "leads": 191,
+    "clickShare": 5.8,
     "leadShare": 22.8,
-    "costPerLead": 47.33
+    "costPerLead": 47.91
    },
    {
     "placement": "instagram_reels",
-    "impressions": 53724,
-    "linkClicks": 872,
-    "spend": 5507.78,
+    "impressions": 54285,
+    "linkClicks": 880,
+    "spend": 5562.91,
     "leads": 122,
     "clickShare": 2.5,
     "leadShare": 14.6,
-    "costPerLead": 45.15
+    "costPerLead": 45.6
    },
    {
     "placement": "facebook_stories",
-    "impressions": 7043,
-    "linkClicks": 493,
-    "spend": 1671.96,
+    "impressions": 7183,
+    "linkClicks": 508,
+    "spend": 1695.32,
     "leads": 10,
     "clickShare": 1.4,
     "leadShare": 1.2,
-    "costPerLead": 167.2
+    "costPerLead": 169.53
    },
    {
     "placement": "instagram_stories",
-    "impressions": 19307,
-    "linkClicks": 364,
-    "spend": 1781.21,
+    "impressions": 19530,
+    "linkClicks": 368,
+    "spend": 1803.43,
     "leads": 21,
     "clickShare": 1.0,
     "leadShare": 2.5,
-    "costPerLead": 84.82
+    "costPerLead": 85.88
    },
    {
     "placement": "marketplace_mobile",
@@ -1362,13 +1398,13 @@
    },
    {
     "placement": "desktop_feed",
-    "impressions": 11715,
-    "linkClicks": 100,
-    "spend": 943.93,
+    "impressions": 12006,
+    "linkClicks": 101,
+    "spend": 958.24,
     "leads": 8,
     "clickShare": 0.3,
     "leadShare": 1.0,
-    "costPerLead": 117.99
+    "costPerLead": 119.78
    },
    {
     "placement": "facebook_reels_overlay",
@@ -1392,9 +1428,9 @@
    },
    {
     "placement": "Unknown",
-    "impressions": 841,
+    "impressions": 872,
     "linkClicks": 9,
-    "spend": 49.61,
+    "spend": 51.13,
     "leads": 0,
     "clickShare": 0.0,
     "leadShare": 0.0,
@@ -1442,19 +1478,19 @@
    },
    {
     "placement": "mobile_web_feed",
-    "impressions": 2728,
+    "impressions": 2821,
     "linkClicks": 5,
-    "spend": 111.77,
+    "spend": 113.51,
     "leads": 1,
     "clickShare": 0.0,
     "leadShare": 0.1,
-    "costPerLead": 111.77
+    "costPerLead": 113.51
    },
    {
     "placement": "instagram_desktop_web_feed",
-    "impressions": 614,
+    "impressions": 624,
     "linkClicks": 4,
-    "spend": 38.15,
+    "spend": 38.5,
     "leads": 0,
     "clickShare": 0.0,
     "leadShare": 0.0,
@@ -1462,9 +1498,19 @@
    },
    {
     "placement": "facebook_reels_mobile_web",
-    "impressions": 1354,
+    "impressions": 1489,
     "linkClicks": 2,
-    "spend": 40.52,
+    "spend": 43.27,
+    "leads": 0,
+    "clickShare": 0.0,
+    "leadShare": 0.0,
+    "costPerLead": null
+   },
+   {
+    "placement": "instagram_mobile_web_feed",
+    "impressions": 280,
+    "linkClicks": 2,
+    "spend": 10.05,
     "leads": 0,
     "clickShare": 0.0,
     "leadShare": 0.0,
@@ -1492,19 +1538,9 @@
    },
    {
     "placement": "instagram_desktop_web_story",
-    "impressions": 34,
+    "impressions": 37,
     "linkClicks": 1,
-    "spend": 4.14,
-    "leads": 0,
-    "clickShare": 0.0,
-    "leadShare": 0.0,
-    "costPerLead": null
-   },
-   {
-    "placement": "instagram_mobile_web_feed",
-    "impressions": 279,
-    "linkClicks": 1,
-    "spend": 10.03,
+    "spend": 4.18,
     "leads": 0,
     "clickShare": 0.0,
     "leadShare": 0.0,
@@ -1512,7 +1548,7 @@
    },
    {
     "placement": "instagram_explore_grid_home",
-    "impressions": 183,
+    "impressions": 187,
     "linkClicks": 0,
     "spend": 2.79,
     "leads": 0,
@@ -1583,7 +1619,7 @@
   ],
   "placementsWindow": {
    "since": "2026-11-01",
-   "until": "2026-12-27"
+   "until": "2026-12-28"
   }
  },
  "esa": {
@@ -1620,16 +1656,22 @@
       "results": 14
      },
      "2026-12-26": {
-      "spend": 457.14,
-      "impressions": 2393,
+      "spend": 457.2,
+      "impressions": 2394,
       "clicks": 210,
       "results": 25
      },
      "2026-12-27": {
-      "spend": 628.19,
-      "impressions": 4812,
-      "clicks": 318,
+      "spend": 629.92,
+      "impressions": 4821,
+      "clicks": 322,
       "results": 29
+     },
+     "2026-12-28": {
+      "spend": 543.11,
+      "impressions": 4504,
+      "clicks": 281,
+      "results": 26
      }
     }
    },
@@ -1739,15 +1781,21 @@
    },
    {
     "date": "2026-12-26",
-    "spend": 457.14,
-    "impressions": 2393,
+    "spend": 457.2,
+    "impressions": 2394,
     "clicks": 210
    },
    {
     "date": "2026-12-27",
-    "spend": 628.19,
-    "impressions": 4812,
-    "clicks": 318
+    "spend": 629.92,
+    "impressions": 4821,
+    "clicks": 322
+   },
+   {
+    "date": "2026-12-28",
+    "spend": 543.11,
+    "impressions": 4504,
+    "clicks": 281
    }
   ]
  },
@@ -2260,6 +2308,15 @@
    },
    {
     "date": "2026-12-27",
+    "leads": 0,
+    "creators": 0,
+    "brands": 0,
+    "purchases": 0,
+    "withHandle": 0,
+    "withWebsite": 0
+   },
+   {
+    "date": "2026-12-28",
     "leads": 0,
     "creators": 0,
     "brands": 0,
